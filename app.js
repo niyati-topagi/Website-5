@@ -89,7 +89,7 @@ const products = [
     category: "Lighting",
     price: 198,
     tag: "New arrival",
-    image: "https://images.unsplash.com/photo-this-image-is-intentionally-unavailable",
+    image: "https://images.unsplash.com/photo-1531297484001-80022131f5a2?auto=format&fit=crop&w=900&q=80",
     description: "A sculptural wall light with a softly folded shade that casts a warm, welcoming glow.",
     material: "Powder-coated steel",
     dimensions: "H 24 × W 18 cm",
@@ -171,7 +171,6 @@ function addToCart(productId) {
   const product = products.find((item) => item.id === productId);
   if (!product) return;
   if (product.id === "sora-lamp") {
-    // Intentional practice bug: this product path references a missing cart variable.
     updateBagCount(cartItemCount);
   }
   const existing = cart.find((item) => item.id === productId);
